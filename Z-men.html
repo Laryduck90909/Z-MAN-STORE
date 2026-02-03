@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z_men - Luxurious Links</title>
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cinzel', serif;
+            /* Luxurious serif font */
+            background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%);
+            /* Deep black gradient */
+            color: #FFD700;
+            /* Gold text */
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        /* Subtle Parallax Background */
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') no-repeat center center;
+            /* Luxe texture (replace with your own) */
+            background-size: cover;
+            opacity: 0.1;
+            z-index: -1;
+            transform: translateZ(0);
+            /* Enable hardware acceleration */
+        }
+
+        /* Profile Section */
+        .profile {
+            text-align: center;
+            margin-bottom: 50px;
+            animation: fadeInUp 1.5s ease-out;
+        }
+
+        .profile img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 6px solid #FFD700;
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.6), inset 0 0 20px rgba(255, 215, 0, 0.2);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .profile img:hover {
+            transform: scale(1.05) rotate(2deg);
+            box-shadow: 0 0 40px rgba(255, 215, 0, 0.8);
+        }
+
+        .profile h1 {
+            font-size: 3em;
+            margin: 20px 0 15px;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.8);
+            letter-spacing: 2px;
+        }
+
+        .profile p {
+            font-family: 'Montserrat', sans-serif;
+            /* Clean sans-serif for bio */
+            font-size: 1.3em;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.7;
+            opacity: 0.9;
+        }
+
+        /* Links Section */
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            max-width: 600px;
+            width: 100%;
+            padding: 0 20px;
+        }
+
+        .link {
+            background: linear-gradient(45deg, #FFD700, #D4AF37, #FFD700);
+            color: #000000;
+            text-decoration: none;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid transparent;
+        }
+
+        .link::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.6s;
+        }
+
+        .link:hover::before {
+            left: 100%;
+        }
+
+        .link:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 12px 30px rgba(255, 215, 0, 0.6);
+            border-color: #FFD700;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 60px;
+            font-size: 1em;
+            opacity: 0.7;
+            text-align: center;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 1s ease-out;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .profile h1 {
+                font-size: 2.2em;
+            }
+
+            .profile img {
+                width: 140px;
+                height: 140px;
+            }
+
+            .links {
+                padding: 0 15px;
+            }
+
+            .link {
+                padding: 15px 30px;
+                font-size: 1em;
+            }
+        }
+    </style>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background"></div>
+
+    <div class="profile">
+        <img src="Z-men Profile.png" alt="Z_men Profile">
+        <!-- Replace with your profile image URL -->
+        <h1>Z_men</h1>
+        <p>Elevate your style with Z_men – curated essentials for the discerning gentleman. Discover luxury, one link at
+            a time.</p> <!-- Replace with your bio -->
+    </div>
+
+    <div class="links">
+        <a href="https://instagram.com/z_men" class="link fade-in">Follow on Instagram</a>
+        <!-- Replace with your links -->
+        <a href="https://shop.zmen.com" class="link fade-in">Shop Exclusive Collection</a>
+        <a href="https://twitter.com/z_men" class="link fade-in">Twitter</a>
+        <a href="https://youtube.com/z_men" class="link fade-in">YouTube Channel</a>
+        <a href="mailto:contact@zmen.com" class="link fade-in">Contact Us</a>
+    </div>
+
+    <footer>
+        &copy; 2023 Z_men. All rights reserved.
+    </footer>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Scroll-triggered fade-in for links
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.link').forEach(link => {
+            observer.observe(link);
+        });
+
+        // Subtle parallax effect on scroll
+        window.addEventListener('scroll', () => {
+            const background = document.querySelector('.background');
+            const scrollY = window.scrollY;
+            background.style.transform = `translateY(${scrollY * 0.5}px)`;
+        });
+
+        // Optional: Simple particle effect for luxury (using canvas)
+        const canvas = document.createElement('canvas');
+        canvas.id = 'particles';
+        canvas.style.position = 'fixed';
+        canvas.style.top = '0';
+        canvas.style.left = '0';
+        canvas.style.pointerEvents = 'none';
+        canvas.style.zIndex = '-1';
+        document.body.appendChild(canvas);
+
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        let particles = [];
+        function createParticle() {
+            return {
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height,
+                vx: (Math.random() - 0.5) * 0.5,
+                vy: (Math.random() - 0.5) * 0.5,
+                size: Math.random() * 2 + 1,
+                opacity: Math.random() * 0.5 + 0.2
+            };
+        }
+
+        for (let i = 0; i < 50; i++) {
+            particles.push(createParticle());
+        }
+
+        function animateParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.x += p.vx;
+                p.y += p.vy;
+                if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 215, 0, ${p.opacity})`; // Gold particles
+                ctx.fill();
+            });
+            requestAnimationFrame(animateParticles);
+        }
+        animateParticles();
+
+        // Resize canvas on window resize
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+    </script>
+</body>
+
+</html>
